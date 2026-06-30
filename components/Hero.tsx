@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Navbar from "./Navbar";
 
 export default function Hero() {
   return (
@@ -6,6 +7,7 @@ export default function Hero() {
       id="home"
       className="relative h-screen overflow-hidden"
     >
+        <Navbar />
       Background Image
       <Image
         src="/images/hero.jpg"
@@ -18,81 +20,7 @@ export default function Hero() {
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/70"></div>
 
-      {/*  NAVBAR  */}
 
-
-<nav className="fixed top-0 left-0 w-full z-50 bg-black/60 backdrop-blur-md border-b border-[#3A3127]">
-
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-1">
-
-          {/* Logo */}
-
-          <a href="#home" className="flex items-center">
-
-          <Image
-  src="/images/logo.png"
-  alt="Creative Studio Logo"
-  width={80}
-  height={80}
-  className="rounded-e-full object-cover"
-/>
-
-          </a>
-
-          {/* Menu */}
-
-          <ul className="hidden md:flex items-center gap-12 text-white font-medium text-base">
-
-            <li>
-              <a
-                href="#home"
-                className="hover:text-[#C9A063] transition duration-300"
-              >
-                Home
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#services"
-                className="hover:text-[#C9A063] transition duration-300"
-              >
-                Services
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#portfolio"
-                className="hover:text-[#C9A063] transition duration-300"
-              >
-                Portfolio
-              </a>
-            </li>
-
-            <li>
-              <a
-                href="#contact"
-                className="hover:text-[#C9A063] transition duration-300"
-              >
-                Contact
-              </a>
-            </li>
-
-          </ul>
-
-          {/* Get Started Button */}
-
-          <a
-            href="#contact"
-            className="hidden md:inline-flex items-center bg-[#C9A063] text-black font-semibold px-5 py-2 rounded-lg hover:bg-[#D8B67A] transition"
-          >
-            Get Started
-          </a>
-
-        </div>
-
-      </nav>
 
       {/*HERO CONTENT  */}
 
